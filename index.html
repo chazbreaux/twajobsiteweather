@@ -167,7 +167,7 @@ a{color:var(--link)}
     <tbody id="rows"></tbody>
   </table></div>
   <div class="bar"><span id="count"></span><button id="more" hidden>Show 20 more</button></div>
-  <details class="about"><summary>About this data</summary><p class="note">Each day&rsquo;s record fills in as it happens, at about 08:00, 12:00 and 17:00 Central time, and only for sites marked for history. Overnight rain covers the previous day from 17:01 to 08:00. Conditions are the average cloud cover for the period (Sunny, Partly cloudy or Cloudy), or Rain if any rain fell during it. The past-24-hour rain total is a NOAA radar-and-gauge estimate for each site&rsquo;s location (via Iowa State&rsquo;s Mesonet); a + after it means the latest hour is still being processed, and when it is unavailable the page shows a weather-model total instead. The history log uses the same radar estimate for its rain amounts and for the Rain call; a value with a + is still missing its latest radar hour or two and may rise a little, and a value with a * is a weather-model estimate shown only until the first radar hours arrive. The log re-checks the last three days, so partial values are finalized and late or revised radar data is picked up. Temperatures and cloud cover come from the weather model. In the downloadable CSV, the columns after the blank one are the weather-model rain amounts for comparison. None of these are gauge readings, so they are estimates. The radar hides its faintest echoes (the light-blue and bright-green returns, roughly under 25 dBZ), because on clear nights these are usually insects, birds or ground clutter rather than rain. On quiet nights, when no site is raining or expected to rain and no storm is in view, it also hides the mid-green returns (roughly 25 to 30 dBZ). As soon as any site is raining, or rain is expected within about two hours, the lighter echoes come back so light rain still shows. Warnings and watches come from the National Weather Service and refresh every 2 minutes. Storm tracks come from the National Weather Service radar storm-tracking data (via Iowa State&rsquo;s Mesonet) and mark radar-detected rotation and its projected path; a rotation or tornado-signature flag is a radar indication, not a confirmed tornado, and some storms are missed or false-alarmed. Future radar (optional checkbox) is an educated guess for the next 90 minutes: the latest real radar slid along the direction the storms are moving, so it assumes they keep the same speed and neither grow nor fade. When storm movement is not available it falls back to a NOAA weather-model forecast (HRRR via Iowa State&rsquo;s Mesonet). Either way it is a projection, not real radar, and it is least reliable for new storms forming or fading. Times on the radar loop are Central time. All of this is a convenience, not a substitute for official alerts, so always follow local emergency instructions. The page refreshes itself, so it can stay open on a screen.</p></details>
+  <details class="about"><summary>About this data</summary><p class="note">Each day&rsquo;s record fills in as it happens, at about 08:00, 12:00 and 17:00 Central time, and only for sites marked for history. Overnight rain covers the previous day from 17:01 to 08:00. Conditions are the average cloud cover for the period (Sunny, Partly cloudy or Cloudy), or Rain if any rain fell during it. The past-24-hour rain total is a NOAA radar-and-gauge estimate for each site&rsquo;s location (via Iowa State&rsquo;s Mesonet); a + after it means the latest hour is still being processed, and when it is unavailable the page shows a weather-model total instead. The history log uses the same radar estimate for its rain amounts and for the Rain call; a value with a + is still missing its latest radar hour or two and may rise a little, and a value with a * is a weather-model estimate shown only until the first radar hours arrive. The log re-checks the last three days, so partial values are finalized and late or revised radar data is picked up. Temperatures and cloud cover come from the weather model. In the downloadable CSV, the columns after the blank one are the weather-model rain amounts for comparison. None of these are gauge readings, so they are estimates. The radar hides its faintest echoes (the light-blue and bright-green returns, roughly under 25 dBZ), because on clear nights these are usually insects, birds or ground clutter rather than rain. On quiet nights, when no site is raining or expected to rain and no storm is in view, it also hides the mid-green returns (roughly 25 to 30 dBZ). As soon as any site is raining, or rain is expected within about two hours, the lighter echoes come back so light rain still shows. For a road that has been traced in sites.txt, rain is checked at several points along it (about every 1.5 miles) and the highest reading is used, so a downpour at one end counts for the whole site; tap its tile or line to highlight the whole road. Warnings and watches come from the National Weather Service and refresh every 2 minutes. Storm tracks come from the National Weather Service radar storm-tracking data (via Iowa State&rsquo;s Mesonet) and mark radar-detected rotation and its projected path; a rotation or tornado-signature flag is a radar indication, not a confirmed tornado, and some storms are missed or false-alarmed. Future radar (optional checkbox) is an educated guess for the next 90 minutes: the latest real radar slid along the direction the storms are moving, so it assumes they keep the same speed and neither grow nor fade. When storm movement is not available it falls back to a NOAA weather-model forecast (HRRR via Iowa State&rsquo;s Mesonet). Either way it is a projection, not real radar, and it is least reliable for new storms forming or fading. Times on the radar loop are Central time. All of this is a convenience, not a substitute for official alerts, so always follow local emergency instructions. The page refreshes itself, so it can stay open on a screen.</p></details>
   <p class="note" id="banNote" hidden></p>
   <p class="note"><a href="data/daily.csv">Download all records (CSV)</a> &nbsp;&middot;&nbsp; <a href="data/daily.xlsx">Download for Excel (one sheet per site)</a> &nbsp;&middot;&nbsp; <a href="report.html">Monthly reports (print)</a></p>
   </div>
@@ -201,7 +201,7 @@ a{color:var(--link)}
     if(code>=51&&code<=57)return"Drizzle"; if(code===61)return"Light rain"; if(code===63)return"Rainy"; if(code===65)return"Heavy rain";
     if(code===66||code===67)return"Freezing rain"; if(code>=71&&code<=77)return"Snowy"; if(code>=80&&code<=82)return"Rain showers";
     if(code===85||code===86)return"Snow showers"; if(code>=95)return"Thunderstorms"; return"Unknown"}
-  var FLAG=/,\s*(history|log|yes)\s*$/i,PRJ=/,\s*project\s*=\s*([^,]+?)\s*(?=,|$)/i,PROJ_RE=/^(\d+-[\w.]+)(?=\s)/;
+  var FLAG=/,\s*(history|log|yes)\s*$/i,PRJ=/,\s*project\s*=\s*([^,]+?)\s*(?=,|$)/i,PROJ_RE=/^(\d+-[\w.]+)(?=\s)/,ROUTE=/,\s*route\s*=\s*([^,]*)/i;
   // a site belongs to a project if its line says ", project=NAME", or its name starts with a job number such as 131-24.03
   // names that start with a letter come first (A to Z), then the numbered jobs in number order (112-25 Site A, 112-25 Site B, 131-24.03 ...)
   function nat(a,b){a=String(a).trim();b=String(b).trim();var ka=/^\d/.test(a)?1:0,kb=/^\d/.test(b)?1:0;
@@ -209,11 +209,21 @@ a{color:var(--link)}
   function projOf(s){return s.project||((s.name.match(PROJ_RE)||[])[1])||""}
   function parseSites(t){
     return t.split(/\r?\n/).map(function(l){l=l.trim(); if(!l||l[0]==="#")return null;
+      var rm=l.match(ROUTE),route=null;if(rm){l=l.replace(ROUTE,"");route=parseRoute(rm[1])}   // ", route=lat lon;lat lon;..." traces a road
       var pm=l.match(PRJ),proj=pm?pm[1].trim():"";if(pm)l=l.replace(PRJ,"");
       var h=FLAG.test(l);l=l.replace(FLAG,"");
       var p=l.split(","); if(p.length<3)return null;
       var lon=parseFloat(p.pop()),lat=parseFloat(p.pop()),name=p.join(",").trim();
-      return(isNaN(lat)||isNaN(lon)||!name)?null:{name:name,lat:lat,lon:lon,history:h,project:proj}}).filter(Boolean)}
+      return(isNaN(lat)||isNaN(lon)||!name)?null:{name:name,lat:lat,lon:lon,history:h,project:proj,route:route,pts:route?samplePts(route):[[lat,lon]]}}).filter(Boolean)}
+  function parseRoute(t){var r=String(t).split(";").map(function(x){var a=x.trim().split(/\s+/);return a.length===2?[parseFloat(a[0]),parseFloat(a[1])]:null}).filter(function(q){return q&&!isNaN(q[0])&&!isNaN(q[1])});return r.length>1?r:null}
+  // rain points along a traced road for the live page: both ends and one about every 3 miles, at most 5 (the nightly log uses more)
+  function samplePts(route){
+    var seg=[],tot=0,i;for(i=0;i<route.length-1;i++){var d=distKm(route[i][0],route[i][1],route[i+1][0],route[i+1][1]);seg.push(d);tot+=d}
+    var n=Math.min(5,Math.max(2,Math.ceil(tot/4.8)+1)),out=[];
+    for(var k=0;k<n;k++){var tg=tot*k/(n-1),j=0,acc=0;while(j<seg.length-1&&acc+seg[j]<tg){acc+=seg[j];j++}
+      var f=seg[j]===0?0:Math.min(1,Math.max(0,(tg-acc)/seg[j]));
+      out.push([route[j][0]+(route[j+1][0]-route[j][0])*f,route[j][1]+(route[j+1][1]-route[j][1])*f])}
+    return out}
   function getJSON(u){return fetch(u+"?t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()})}
   function getText(u){return fetch(u+"?t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.text()})}
 
@@ -230,7 +240,16 @@ a{color:var(--link)}
   // ---- map + radar ----
   var map=L.map("map",{zoomControl:true}).setView([37.5,-96],4);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap contributors"}).addTo(map);
-  var markerLayer=L.layerGroup().addTo(map),warnLayer=L.layerGroup().addTo(map),stormLayer=L.layerGroup().addTo(map);
+  var routeLayer=L.layerGroup().addTo(map),markerLayer=L.layerGroup().addTo(map),warnLayer=L.layerGroup().addTo(map),stormLayer=L.layerGroup().addTo(map);
+  // traced roads: a thin line for each road; the one you pick (tile or line) is drawn thick with the whole length highlighted
+  var SELROUTE=null,routeKey="";
+  function drawRoutes(){
+    var k=SITES.map(function(s){return s.route?s.name+":"+s.route.length:""}).join("|")+"#"+SELROUTE;if(k===routeKey)return;routeKey=k;
+    routeLayer.clearLayers();
+    SITES.forEach(function(s,i){if(!s.route)return;var sel=SELROUTE===i,ll=s.route.map(function(q){return[q[0],q[1]]});
+      if(sel)L.polyline(ll,{color:"#fff",weight:11,opacity:.95,interactive:false}).addTo(routeLayer);
+      L.polyline(ll,{color:sel?"#e8710a":"#1d6fd1",weight:sel?6:3,opacity:sel?1:.6,bubblingMouseEvents:false}).on("click",function(){showOnMap(i)}).bindTooltip(s.name,{sticky:true}).addTo(routeLayer)})}
+  map.on("click",function(){if(SELROUTE!=null){SELROUTE=null;drawRoutes()}});
   function setNames(){$("map").classList.toggle("showNames",map.getZoom()>=12)}   // names on every pin only when zoomed in; busy sites always show theirs
   map.on("zoomend",setNames);setNames();
   // pins: quiet sites that would overlap are merged into one numbered pin; sites needing attention always get their own pin
@@ -281,7 +300,7 @@ a{color:var(--link)}
   // TVs, computers and tablets always fit every site.
   var MAPALL=false;
   function fitSites(pad){
-    var pts=SITES.map(function(x){return[x.lat,x.lon]});
+    var pts=[];SITES.forEach(function(x){if(x.route)x.route.forEach(function(q){pts.push(q)});else pts.push([x.lat,x.lon])});
     if(!pts.length)return;
     if(pts.length===1){map.setView(pts[0],10);return}
     if(window.innerWidth<700&&!MAPALL&&pts.length>=5){
@@ -296,7 +315,9 @@ a{color:var(--link)}
       fitSites(on?40:60);drawPins()},60)}
   $("expand").onclick=function(){setMapFull(!document.body.classList.contains("mapfull"))};
   document.addEventListener("keydown",function(e){if(e.key==="Escape"&&document.body.classList.contains("mapfull"))setMapFull(false)});
-  function showOnMap(i){if(document.body.classList.contains("mapfull"))setMapFull(false);var s=SITES[i];if(!s)return;PENDPOP=i;map.once("moveend",drawPins);map.flyTo([s.lat,s.lon],13);window.scrollTo({top:$("map").offsetTop-12,behavior:"smooth"})}
+  function showOnMap(i){if(document.body.classList.contains("mapfull"))setMapFull(false);var s=SITES[i];if(!s)return;PENDPOP=i;SELROUTE=s.route?i:null;drawRoutes();map.once("moveend",drawPins);
+    if(s.route)map.fitBounds(L.latLngBounds(s.route),{padding:[50,50],maxZoom:15});else map.flyTo([s.lat,s.lon],13);
+    setTimeout(function(){if(PENDPOP!=null)drawPins()},1500);window.scrollTo({top:$("map").offsetTop-12,behavior:"smooth"})}
   map.on("zoomend",function(){drawPins()});
   // smooth forecast layer: the model tiles for the whole view are joined first, then rounded off once (no tile seams), weak scattered echoes are dropped, and edges fade
   var SMOOTH=!!(L.Layer&&L.Layer.extend&&L.DomUtil),fBuild=0,RAINMODE=false;
@@ -455,7 +476,7 @@ a{color:var(--link)}
     if($("fcst").checked&&Date.now()-fBuilt>15*60000)buildFuture()}
 
   // ---- state ----
-  var SITES=[],READ=[],LIVE={},FC={},ALERTS={},markers=[],siteKey="",lastLive="",liveFail=false,started=false,OPEN=null,RAIN24={},RADAR={},BANS=[],BANUPD="",COUNTY={},STORMS=[],WARN=[],stormFail=false,warnFail=false;
+  var SITES=[],READ=[],LIVE={},FC={},ALERTS={},markers=[],siteKey="",lastLive="",liveFail=false,WXERR="",WXSRC="",started=false,OPEN=null,RAIN24={},RADAR={},BANS=[],BANUPD="",COUNTY={},STORMS=[],WARN=[],stormFail=false,warnFail=false;
   var SEV={Extreme:4,Severe:3,Moderate:2,Minor:1};
   // any Warning is red, any Watch or Statement is at least amber, whatever severity the NWS tags it with
   function lvl(a){var v=SEV[a.severity]||1,e=a.event||"";if(/warning|emergency/i.test(e))v=Math.max(v,3);else if(/watch|statement/i.test(e))v=Math.max(v,2);return v}
@@ -502,44 +523,94 @@ a{color:var(--link)}
     var P=h.precipitation,rain=null;
     if(i>=23){rain=0;for(var k=i-23;k<=i;k++){if(P[k]==null){rain=null;break}rain+=P[k]}}
     return{fc:{time:h.time.slice(i),precipitation:P.slice(i),precipitation_probability:(h.precipitation_probability||[]).slice(i)},rain24:rain==null?null:Math.round(rain*100)/100}}
+  // for a traced road: temperature, wind and sky from the point nearest the middle; rain and chances are the highest along the road
+  function roadHourly(s,arr){
+    var as=s.pts.map(function(q,k){return arr[s._i0+k]}).filter(function(a){return a&&a.current});if(!as.length)return null;
+    if(as.length===1||s.pts.length===1)return as[0];
+    var ci=0,best=1e9;s.pts.forEach(function(q,k){var a=arr[s._i0+k];if(!a||!a.current)return;var d=distKm(q[0],q[1],s.lat,s.lon);if(d<best){best=d;ci=k}});
+    var c=arr[s._i0+ci],hh=c.hourly;if(!hh)return c;
+    var mx=function(f){return hh.time.map(function(t,i){var v=null;as.forEach(function(a){var x=a.hourly&&a.hourly[f]&&a.hourly[f][i];if(x!=null&&(v==null||x>v))v=x});return v})};
+    var out={current:Object.assign({},c.current),hourly:Object.assign({},hh)};
+    out.hourly.precipitation=mx("precipitation");out.hourly.precipitation_probability=mx("precipitation_probability");
+    out.current.precipitation=Math.max.apply(null,as.map(function(a){return a.current.precipitation||0}));
+    return out}
   function loadWeather(){
     var S=SITES.slice();if(!S.length)return Promise.resolve();
-    var u="https://api.open-meteo.com/v1/forecast?latitude="+S.map(function(s){return s.lat}).join(",")+"&longitude="+S.map(function(s){return s.lon}).join(",")+
+    var C=[];S.forEach(function(s){s._i0=C.length;s.pts.forEach(function(q){C.push(q)})});
+    var u="https://api.open-meteo.com/v1/forecast?latitude="+C.map(function(q){return q[0].toFixed(4)}).join(",")+"&longitude="+C.map(function(q){return q[1].toFixed(4)}).join(",")+
       "&current=temperature_2m,weather_code,is_day,wind_speed_10m,precipitation&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&hourly=precipitation,precipitation_probability&past_hours=24&forecast_hours=12&timezone=America%2FChicago";
-    return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    function go(){return fetch(u).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(j){if(j&&j.error)throw new Error(String(j.reason||"error").slice(0,60));return j})}
+    return go().catch(function(){return new Promise(function(ok){setTimeout(ok,1500)}).then(go)}).then(function(j){
       var arr=Array.isArray(j)?j:[j],L2={},F2={},R2={};
-      S.forEach(function(s,i){var a=arr[i];if(a&&a.current){L2[s.name]=a.current;var sp=splitHourly(a.hourly,a.current.time);F2[s.name]=sp.fc;R2[s.name]=sp.rain24}});
-      LIVE=L2;FC=F2;RAIN24=R2;lastLive=hm(new Date());liveFail=false}).catch(function(){liveFail=true})}
+      S.forEach(function(s,i){var a=roadHourly(s,arr);if(a&&a.current){L2[s.name]=a.current;var sp=splitHourly(a.hourly,a.current.time);F2[s.name]=sp.fc;R2[s.name]=sp.rain24}});
+      if(!Object.keys(L2).length)throw new Error("no data returned");
+      LIVE=L2;FC=F2;RAIN24=R2;lastLive=hm(new Date());liveFail=false;WXERR="";WXSRC="";
+      try{localStorage.setItem("wx1",JSON.stringify({t:Date.now(),l:lastLive,L:L2,F:F2,R:R2}))}catch(e){}
+    }).catch(function(e){
+      WXERR=(e&&e.message)||"network error";
+      return nwsBackup(S).then(function(n){
+        if(n){LIVE=LIVE;lastLive=hm(new Date());liveFail=false;WXSRC="NWS";return}
+        liveFail=true;
+      if(!Object.keys(LIVE).length){   // nothing yet: show the last good reading if it is under 90 minutes old
+        try{var c=JSON.parse(localStorage.getItem("wx1")||"null");if(c&&Date.now()-c.t<90*6e4){LIVE=c.L;FC=c.F;RAIN24=c.R;lastLive=c.l}}catch(x){}}})})}
   // radar + gauge rain estimate (NOAA Stage IV via Iowa Mesonet), last 24 h in hourly pieces; replaces the model total when available
   function utcDay(d){return d.toISOString().slice(0,10)}
   function loadRadar(){
     var now=Date.now(),days=[utcDay(new Date(now-864e5)),utcDay(new Date(now))],cut=now-864e5;
-    return Promise.all(SITES.map(function(s){
-      return Promise.all(days.map(function(d){return fetch("https://mesonet.agron.iastate.edu/json/stage4.py?valid="+d+"&lat="+s.lat.toFixed(4)+"&lon="+s.lon.toFixed(4)).then(function(r){if(!r.ok)throw 0;return r.json()})})).then(function(a){
+    function onePt(q){
+      return Promise.all(days.map(function(d){return fetch("https://mesonet.agron.iastate.edu/json/stage4.py?valid="+d+"&lat="+q[0].toFixed(4)+"&lon="+q[1].toFixed(4)).then(function(r){if(!r.ok)throw 0;return r.json()})})).then(function(a){
         var tot=0,got=0,pend=0;
         a.forEach(function(j){(j.data||[]).forEach(function(e){var t=Date.parse(e.end_valid);if(!(t>cut&&t<=now))return;if(e.precip_in==null){pend++;return}tot+=e.precip_in;got++})});
         if(got<12)throw 0;
-        RADAR[s.name]={v:Math.round(tot*100)/100,pend:pend}
+        return{v:Math.round(tot*100)/100,pend:pend}}).catch(function(){return null})}
+    // a traced road is checked at several points and keeps the highest rain
+    return Promise.all(SITES.map(function(s){
+      return Promise.all(s.pts.map(onePt)).then(function(rs){
+        rs=rs.filter(Boolean);if(!rs.length)throw 0;
+        RADAR[s.name]={v:Math.max.apply(null,rs.map(function(x){return x.v})),pend:Math.max.apply(null,rs.map(function(x){return x.pend}))}
       }).catch(function(){delete RADAR[s.name]})}))}
   // NWS hourly forecast: chance of rain for each hour (replaces Open-Meteo's chances when available)
+  function nwsPeriods(lat,lon){
+    var k="fh:"+lat+","+lon,url=null;try{url=localStorage.getItem(k)}catch(e){}
+    var get=url?Promise.resolve(url):fetch("https://api.weather.gov/points/"+lat.toFixed(4)+","+lon.toFixed(4)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var u=j.properties&&j.properties.forecastHourly;if(!u)throw 0;try{localStorage.setItem(k,u)}catch(e){}return u});
+    return get.then(function(u){return fetch(u).then(function(r){if(!r.ok){try{localStorage.removeItem(k)}catch(e){}throw 0}return r.json()})}).then(function(j){return(j.properties&&j.properties.periods)||[]}).catch(function(){return null})}
+  function nwsMap(lat,lon){
+    return nwsPeriods(lat,lon).then(function(per){if(!per)return null;var m={};
+      per.forEach(function(p){var v=p.probabilityOfPrecipitation&&p.probabilityOfPrecipitation.value;m[String(p.startTime).slice(0,13)+":00"]=v==null?0:Math.round(v)});
+      return m})}
+  // backup when the weather model service is down: temperature, sky and wind from the National Weather Service hourly forecast
+  function nwsCode(t){t=String(t||"").toLowerCase();
+    if(/thunder/.test(t))return 95;if(/snow|flurr/.test(t))return 73;if(/freezing/.test(t))return 66;if(/shower/.test(t))return 80;if(/drizzle/.test(t))return 51;
+    if(/heavy rain/.test(t))return 65;if(/slight chance|chance/.test(t)&&/rain/.test(t))return 61;if(/rain/.test(t))return 63;if(/fog/.test(t))return 45;
+    if(/partly/.test(t))return 2;if(/mostly cloudy|overcast|cloudy/.test(t))return 3;if(/mostly sunny|mostly clear/.test(t))return 1;return 0}
+  function nwsBackup(S){
+    var any=0;
+    return Promise.all(S.map(function(s){return nwsPeriods(s.lat,s.lon).then(function(per){
+      if(!per||!per.length)return;var p=per[0],w=String(p.windSpeed||"").match(/\d+/g),pop=[],tm=[];
+      per.slice(0,24).forEach(function(q){tm.push(String(q.startTime).slice(0,13)+":00");var v=q.probabilityOfPrecipitation&&q.probabilityOfPrecipitation.value;pop.push(v==null?0:Math.round(v))});
+      var t=p.temperatureUnit==="C"?p.temperature*9/5+32:p.temperature;
+      LIVE[s.name]={time:tm[0],temperature_2m:t,weather_code:nwsCode(p.shortForecast),is_day:p.isDaytime?1:0,wind_speed_10m:w?+w[w.length-1]:0,precipitation:0};
+      FC[s.name]={time:tm,precipitation:tm.map(function(){return 0}),precipitation_probability:pop,nws:true};RAIN24[s.name]=null;any++})})).then(function(){return any})}
   function loadNWS(){
     return Promise.all(SITES.map(function(s){
       var f=FC[s.name];if(!f||!f.time)return null;
-      var k="fh:"+ckey(s),url=null;try{url=localStorage.getItem(k)}catch(e){}
-      var get=url?Promise.resolve(url):fetch("https://api.weather.gov/points/"+s.lat.toFixed(4)+","+s.lon.toFixed(4)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var u=j.properties&&j.properties.forecastHourly;if(!u)throw 0;try{localStorage.setItem(k,u)}catch(e){}return u});
-      return get.then(function(u){return fetch(u).then(function(r){if(!r.ok){try{localStorage.removeItem(k)}catch(e){}throw 0}return r.json()})}).then(function(j){
-        var per=(j.properties&&j.properties.periods)||[],m={};
-        per.forEach(function(p){var v=p.probabilityOfPrecipitation&&p.probabilityOfPrecipitation.value;m[String(p.startTime).slice(0,13)+":00"]=v==null?0:Math.round(v)});
-        var pr=f.time.map(function(t){return m[t]!=null?m[t]:null});
-        if(pr.some(function(v){return v!=null})){f.precipitation_probability=pr.map(function(v,i){return v!=null?v:(f.precipitation_probability[i]!=null?f.precipitation_probability[i]:null)});f.nws=true}
-      }).catch(function(){})}))}
+      var q=s.pts.length>3?[s.pts[0],s.pts[Math.floor(s.pts.length/2)],s.pts[s.pts.length-1]]:s.pts;   // a road is checked at both ends and the middle
+      return Promise.all(q.map(function(p){return nwsMap(p[0],p[1])})).then(function(ms){
+        ms=ms.filter(Boolean);if(!ms.length)return;
+        var pr=f.time.map(function(t){var v=null;ms.forEach(function(m){if(m[t]!=null&&(v==null||m[t]>v))v=m[t]});return v});
+        if(pr.some(function(v){return v!=null})){f.precipitation_probability=pr.map(function(v,i){return v!=null?v:(f.precipitation_probability[i]!=null?f.precipitation_probability[i]:null)});f.nws=true}})}))}
   function loadAlerts(){
     var S=SITES.slice();
-    return Promise.all(S.map(function(s){
-      return fetch("https://api.weather.gov/alerts/active?point="+s.lat.toFixed(4)+","+s.lon.toFixed(4)).then(function(r){if(!r.ok)throw 0;return r.json()})
+    function one(q){return fetch("https://api.weather.gov/alerts/active?point="+q[0].toFixed(4)+","+q[1].toFixed(4)).then(function(r){if(!r.ok)throw 0;return r.json()})
         .then(function(j){return(j.features||[]).map(function(f){return f.properties}).filter(function(p){
           var e=p&&(p.ends||p.expires);return p&&p.event&&p.messageType!=="Cancel"&&(!e||new Date(e)>new Date())})})
-        .catch(function(){return null})
+        .catch(function(){return null})}
+    // a traced road gets any alert that covers any part of it (checked at both ends and the middle)
+    return Promise.all(S.map(function(s){
+      var q=s.pts.length>3?[s.pts[0],s.pts[Math.floor(s.pts.length/2)],s.pts[s.pts.length-1]]:s.pts;
+      return Promise.all(q.map(one)).then(function(rs){
+        var ok=rs.filter(Boolean);if(!ok.length)return null;var seen={},out=[];
+        ok.forEach(function(a){a.forEach(function(p){var k=p.id||(p.event+"|"+p.ends+"|"+p.headline);if(!seen[k]){seen[k]=1;out.push(p)}})});return out})
     })).then(function(res){var a={};S.forEach(function(s,i){a[s.name]=res[i]});ALERTS=a})}
 
   // ---- burn bans (list kept in burnbans.txt; the county of each site is looked up from its coordinates) ----
@@ -581,7 +652,7 @@ a{color:var(--link)}
       'Always confirm on the <a href="'+BAN_URL+'">Mississippi Forestry Commission burn ban page</a>.'}
 
   // ---- storm tracks and warning areas ----
-  function nearSite(lat,lon){return SITES.some(function(s){return distKm(s.lat,s.lon,lat,lon)<=NEAR_KM})}
+  function nearSite(lat,lon){return SITES.some(function(s){return s.pts.some(function(q){return distKm(q[0],q[1],lat,lon)<=NEAR_KM})})}
   function loadStorms(){
     return fetch("https://mesonet.agron.iastate.edu/geojson/nexrad_attr.py").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
       var out=[],mv0=[];
@@ -606,6 +677,11 @@ a{color:var(--link)}
       warnFail=false}).catch(function(){warnFail=true})}
   // will a flagged storm pass within ~10 mi of this site in the next 90 minutes?
   function approach(s){
+    if(!s.route)return approach1(s);
+    var best=null;   // a traced road: the most serious (then earliest) approach to any point along it
+    s.pts.forEach(function(q){var c=approach1({lat:q[0],lon:q[1]});if(c&&(!best||c.lvl>best.lvl||(c.lvl===best.lvl&&c.eta<best.eta)))best=c});
+    return best}
+  function approach1(s){
     var best=null,cl=Math.cos(rad(s.lat));
     STORMS.forEach(function(st){
       var sx=(st.lon-s.lon)*cl*111.32,sy=(st.lat-s.lat)*110.57,d0=Math.sqrt(sx*sx+sy*sy),vx=0,vy=0,mv=isFinite(st.drct)&&st.sknt>0;
@@ -727,6 +803,7 @@ a{color:var(--link)}
 
     drawPins();drawOverlays();
     var key=SITES.map(function(s){return s.name+s.lat+s.lon}).join(";");
+    drawRoutes();
     if(key!==siteKey&&SITES.length){siteKey=key;map.invalidateSize();
       fitSites(60)}
     if(!started){started=true;if(window.innerWidth>=1100&&SITES.length&&!timer)startLoop()}
