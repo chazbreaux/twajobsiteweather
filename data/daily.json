@@ -8457,7 +8457,11 @@
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 77,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
@@ -8469,31 +8473,43 @@
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 77,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
 "site": "131-24.03 Site A",
 "model_overnight_rain_in": 2.12,
-"overnight_rain_in": 4.99,
+"overnight_rain_in": 4.98,
 "temp_8am_f": 72,
 "model_am_rain_in": 0.0,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 77,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 76
 },
 {
 "date": "2026-12-04",
 "site": "131-24.03 Site B",
 "model_overnight_rain_in": 1.14,
-"overnight_rain_in": 6.18,
+"overnight_rain_in": 6.19,
 "temp_8am_f": 72,
 "model_am_rain_in": 0.02,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 78,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 76
 },
 {
 "date": "2026-12-04",
@@ -8505,19 +8521,27 @@
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 76,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
 "site": "131-24.04 Site A",
 "model_overnight_rain_in": 0.52,
-"overnight_rain_in": 8.9,
+"overnight_rain_in": 8.91,
 "temp_8am_f": 72,
 "model_am_rain_in": 0.0,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 77,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
@@ -8529,19 +8553,27 @@
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 78,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
 "site": "131-24.04 Site D",
 "model_overnight_rain_in": 2.25,
-"overnight_rain_in": 6.85,
+"overnight_rain_in": 6.83,
 "temp_8am_f": 70,
 "model_am_rain_in": 0.03,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 77,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
@@ -8553,19 +8585,27 @@
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 76,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 76
 },
 {
 "date": "2026-12-04",
 "site": "162-19A Perry Industrial Bridge",
 "model_overnight_rain_in": 1.15,
-"overnight_rain_in": 2.92,
+"overnight_rain_in": 2.89,
 "temp_8am_f": 72,
 "model_am_rain_in": 0.28,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 76,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.45,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
@@ -8577,42 +8617,58 @@
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 76,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 76
 },
 {
 "date": "2026-12-04",
 "site": "Buck Creek Road",
 "model_overnight_rain_in": 3.03,
-"overnight_rain_in": 2.66,
+"overnight_rain_in": 2.69,
 "temp_8am_f": 72,
 "model_am_rain_in": 0.0,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 76,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.06,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
 "site": "Ellis Odom Bridge",
 "model_overnight_rain_in": 3.85,
-"overnight_rain_in": 2.47,
+"overnight_rain_in": 2.48,
 "temp_8am_f": 71,
 "model_am_rain_in": 0.0,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 76,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 },
 {
 "date": "2026-12-04",
 "site": "Hickory Grove Church Bridge",
 "model_overnight_rain_in": 2.58,
-"overnight_rain_in": 2.57,
+"overnight_rain_in": 2.59,
 "temp_8am_f": 72,
 "model_am_rain_in": 0.0,
 "am_conditions": "Cloudy",
 "am_rain_in": 0.0,
 "temp_12pm_f": 76,
-"radar_pending": ""
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 75
 }
 ]
