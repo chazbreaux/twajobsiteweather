@@ -527,17 +527,31 @@ date,site,overnight_rain_in,temp_8am_f,am_conditions,am_rain_in,temp_12pm_f,pm_c
 2026-12-03,Buck Creek Road,0.0,53,Cloudy,0.0,70,Cloudy,0.0,70,,,0.0,0.0,0.0
 2026-12-03,Ellis Odom Bridge,0.0,53,Cloudy,0.0,70,Cloudy,0.0,70,,,0.0,0.0,0.0
 2026-12-03,Hickory Grove Church Bridge,0.0,54,Cloudy,0.0,70,Cloudy,0.0,70,,,0.0,0.0,0.0
-2026-12-04,112-25 Site A,6.26,70,Cloudy,0.0,77,Partly cloudy,0.0,75,,,2.2,0.13,0.0
-2026-12-04,112-25 Site B,6.26,70,Cloudy,0.0,77,Partly cloudy,0.0,75,,,2.2,0.13,0.0
+2026-12-04,112-25 Site A,6.25,70,Cloudy,0.0,77,Partly cloudy,0.0,75,,,2.2,0.13,0.0
+2026-12-04,112-25 Site B,6.25,70,Cloudy,0.0,77,Partly cloudy,0.0,75,,,2.2,0.13,0.0
 2026-12-04,131-24.03 Site A,4.98,72,Cloudy,0.0,77,Cloudy,0.0,76,,,2.12,0.0,0.0
 2026-12-04,131-24.03 Site B,6.19,72,Cloudy,0.0,78,Partly cloudy,0.0,76,,,1.14,0.02,0.0
-2026-12-04,131-24.03 Site C,6.05,71,Cloudy,0.0,76,Partly cloudy,0.0,75,,,1.37,0.02,0.0
-2026-12-04,131-24.04 Site A,8.91,72,Cloudy,0.0,77,Cloudy,0.0,75,,,0.52,0.0,0.0
+2026-12-04,131-24.03 Site C,6.04,71,Cloudy,0.0,76,Partly cloudy,0.0,75,,,1.37,0.02,0.0
+2026-12-04,131-24.04 Site A,8.92,72,Cloudy,0.0,77,Cloudy,0.0,75,,,0.52,0.0,0.0
 2026-12-04,131-24.04 Site C,8.42,72,Cloudy,0.0,78,Partly cloudy,0.0,75,,,0.14,0.0,0.0
 2026-12-04,131-24.04 Site D,6.83,70,Cloudy,0.0,77,Partly cloudy,0.0,75,,,2.25,0.03,0.0
 2026-12-04,131-24.07 St. Ellen,3.15,73,Cloudy,0.0,76,Partly cloudy,0.0,76,,,0.03,0.0,0.0
 2026-12-04,162-19A Perry Industrial Bridge,2.89,72,Cloudy,0.0,76,Rain,0.01,75,,,1.15,0.28,0.45
 2026-12-04,Bexley Road,1.9,73,Cloudy,0.0,76,Partly cloudy,0.0,76,,,0.02,0.1,0.0
-2026-12-04,Buck Creek Road,2.69,72,Cloudy,0.0,76,Cloudy,0.0,75,,,3.03,0.0,0.06
-2026-12-04,Ellis Odom Bridge,2.48,71,Cloudy,0.0,76,Cloudy,0.0,75,,,3.85,0.0,0.0
-2026-12-04,Hickory Grove Church Bridge,2.59,72,Cloudy,0.0,76,Cloudy,0.0,75,,,2.58,0.0,0.0
+2026-12-04,Buck Creek Road,2.71,72,Cloudy,0.0,76,Cloudy,0.0,75,,,3.03,0.0,0.06
+2026-12-04,Ellis Odom Bridge,2.5,71,Cloudy,0.0,76,Cloudy,0.0,75,,,3.85,0.0,0.0
+2026-12-04,Hickory Grove Church Bridge,2.61,72,Cloudy,0.0,76,Cloudy,0.0,75,,,2.58,0.0,0.0
+2026-12-05,112-25 Site A,0.0,71,Partly cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,112-25 Site B,0.0,71,Partly cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,131-24.03 Site A,0.0,72,Cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,131-24.03 Site B,0.0,72,Cloudy,0.0,79,,,,,,0.0,0.0,
+2026-12-05,131-24.03 Site C,0.0,71,Partly cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,131-24.04 Site A,0.0,72,Cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,131-24.04 Site C,0.0,71,Cloudy,0.0,79,,,,,,0.04,0.0,
+2026-12-05,131-24.04 Site D,0.0,71,Cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,131-24.07 St. Ellen,0.0,73,Cloudy,0.0,79,,,,,,0.0,0.0,
+2026-12-05,162-19A Perry Industrial Bridge,0.0,72,Cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,Bexley Road,0.0,73,Cloudy,0.0,79,,,,,,0.06,0.0,
+2026-12-05,Buck Creek Road,0.0,72,Cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,Ellis Odom Bridge,0.0,72,Cloudy,0.0,78,,,,,,0.0,0.0,
+2026-12-05,Hickory Grove Church Bridge,0.0,72,Cloudy,0.0,78,,,,,,0.0,0.0,
