@@ -9155,7 +9155,7 @@
 "date": "2026-12-07",
 "site": "131-24.03 Site A",
 "model_overnight_rain_in": 0.06,
-"overnight_rain_in": 0.02,
+"overnight_rain_in": 0.04,
 "temp_8am_f": 56,
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
@@ -9171,7 +9171,7 @@
 "date": "2026-12-07",
 "site": "131-24.03 Site B",
 "model_overnight_rain_in": 0.02,
-"overnight_rain_in": 0.05,
+"overnight_rain_in": 0.06,
 "temp_8am_f": 56,
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
@@ -9187,7 +9187,7 @@
 "date": "2026-12-07",
 "site": "131-24.03 Site C",
 "model_overnight_rain_in": 0.0,
-"overnight_rain_in": 0.03,
+"overnight_rain_in": 0.05,
 "temp_8am_f": 56,
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
@@ -9299,7 +9299,7 @@
 "date": "2026-12-07",
 "site": "Buck Creek Road",
 "model_overnight_rain_in": 0.0,
-"overnight_rain_in": 0.03,
+"overnight_rain_in": 0.04,
 "temp_8am_f": 56,
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
@@ -9315,7 +9315,7 @@
 "date": "2026-12-07",
 "site": "Ellis Odom Bridge",
 "model_overnight_rain_in": 0.0,
-"overnight_rain_in": 0.21,
+"overnight_rain_in": 0.24,
 "temp_8am_f": 55,
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
@@ -9331,7 +9331,7 @@
 "date": "2026-12-07",
 "site": "Hickory Grove Church Bridge",
 "model_overnight_rain_in": 0.02,
-"overnight_rain_in": 0.14,
+"overnight_rain_in": 0.15,
 "temp_8am_f": 55,
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
@@ -9357,7 +9357,7 @@
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
 "temp_5pm_f": 55,
-"radar_pending": "pm"
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9373,7 +9373,7 @@
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
 "temp_5pm_f": 55,
-"radar_pending": "pm"
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9388,8 +9388,8 @@
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
-"temp_5pm_f": 58,
-"radar_pending": "pm"
+"temp_5pm_f": 57,
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9405,7 +9405,7 @@
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
 "temp_5pm_f": 57,
-"radar_pending": "pm"
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9421,7 +9421,7 @@
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
 "temp_5pm_f": 56,
-"radar_pending": "pm"
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9436,8 +9436,8 @@
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
-"temp_5pm_f": 58,
-"radar_pending": "pm"
+"temp_5pm_f": 57,
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9452,8 +9452,8 @@
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
-"temp_5pm_f": 58,
-"radar_pending": "pm"
+"temp_5pm_f": 57,
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9468,8 +9468,8 @@
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
-"temp_5pm_f": 56,
-"radar_pending": "pm"
+"temp_5pm_f": 55,
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9484,8 +9484,8 @@
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
-"temp_5pm_f": 59,
-"radar_pending": "pm"
+"temp_5pm_f": 58,
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9501,7 +9501,7 @@
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
 "temp_5pm_f": 56,
-"radar_pending": "pm"
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9516,8 +9516,8 @@
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
-"temp_5pm_f": 59,
-"radar_pending": "pm"
+"temp_5pm_f": 58,
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9533,7 +9533,7 @@
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
 "temp_5pm_f": 56,
-"radar_pending": "pm"
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9548,8 +9548,8 @@
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
-"temp_5pm_f": 55,
-"radar_pending": "pm"
+"temp_5pm_f": 56,
+"radar_pending": ""
 },
 {
 "date": "2026-12-08",
@@ -9565,6 +9565,230 @@
 "pm_conditions": "Sunny",
 "pm_rain_in": 0.0,
 "temp_5pm_f": 56,
-"radar_pending": "pm"
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "112-25 Site A",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 51,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 55,
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.02,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "112-25 Site B",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 51,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 55,
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.02,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "131-24.03 Site A",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.0,
+"am_conditions": "Rain",
+"am_rain_in": 0.01,
+"temp_12pm_f": 56,
+"model_pm_rain_in": 0.03,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 54,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "131-24.03 Site B",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.0,
+"am_conditions": "Rain",
+"am_rain_in": 0.03,
+"temp_12pm_f": 56,
+"model_pm_rain_in": 0.04,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "131-24.03 Site C",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 55,
+"model_pm_rain_in": 0.02,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "131-24.04 Site A",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.15,
+"am_conditions": "Rain",
+"am_rain_in": 0.1,
+"temp_12pm_f": 55,
+"model_pm_rain_in": 0.07,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "131-24.04 Site C",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 53,
+"model_am_rain_in": 0.04,
+"am_conditions": "Rain",
+"am_rain_in": 0.08,
+"temp_12pm_f": 55,
+"model_pm_rain_in": 0.02,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "131-24.04 Site D",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 55,
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.02,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "131-24.07 St. Ellen",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.09,
+"am_conditions": "Rain",
+"am_rain_in": 0.16,
+"temp_12pm_f": 55,
+"model_pm_rain_in": 0.03,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.04,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "162-19A Perry Industrial Bridge",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 56,
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 52,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "Bexley Road",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.03,
+"temp_8am_f": 51,
+"model_am_rain_in": 0.07,
+"am_conditions": "Rain",
+"am_rain_in": 0.13,
+"temp_12pm_f": 54,
+"model_pm_rain_in": 0.04,
+"pm_conditions": "Cloudy",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "Buck Creek Road",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 56,
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "Ellis Odom Bridge",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 51,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 54,
+"model_pm_rain_in": 0.03,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 53,
+"radar_pending": ""
+},
+{
+"date": "2026-12-09",
+"site": "Hickory Grove Church Bridge",
+"model_overnight_rain_in": 0.0,
+"overnight_rain_in": 0.0,
+"temp_8am_f": 52,
+"model_am_rain_in": 0.0,
+"am_conditions": "Cloudy",
+"am_rain_in": 0.0,
+"temp_12pm_f": 56,
+"model_pm_rain_in": 0.02,
+"pm_conditions": "Rain",
+"pm_rain_in": 0.01,
+"temp_5pm_f": 53,
+"radar_pending": ""
 }
 ]
