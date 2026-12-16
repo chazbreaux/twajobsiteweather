@@ -675,9 +675,23 @@ date,site,overnight_rain_in,temp_8am_f,am_conditions,am_rain_in,temp_12pm_f,pm_c
 2026-12-14,131-24.04 Site A,0.0,64,Cloudy,0.0,67,Cloudy,0.0,59,,,0.0,0.03,0.07
 2026-12-14,131-24.04 Site C,0.0,64,Partly cloudy,0.0,69,Cloudy,0.0,60,,,0.0,0.0,0.14
 2026-12-14,131-24.04 Site D,0.0,64,Partly cloudy,0.0,67,Rain,0.02,59,,,0.02,0.0,0.16
-2026-12-14,131-24.07 St. Ellen,0.0,64,Rain,0.34,69,Cloudy,0.0,60,,,0.0,0.0,0.06
+2026-12-14,131-24.07 St. Ellen,0.0,64,Rain,0.35,69,Cloudy,0.0,60,,,0.0,0.0,0.06
 2026-12-14,162-19A Perry Industrial Bridge,0.03,64,Cloudy,0.0,69,Cloudy,0.0,58,,,0.02,0.0,0.02
-2026-12-14,Bexley Road,0.0,64,Rain,0.33,69,Rain,0.03,60,,,0.0,0.0,0.0
+2026-12-14,Bexley Road,0.0,64,Rain,0.34,69,Rain,0.03,60,,,0.0,0.0,0.0
 2026-12-14,Buck Creek Road,0.04,63,Cloudy,0.0,67,Cloudy,0.0,57,,,0.02,0.17,0.04
 2026-12-14,Ellis Odom Bridge,0.04,62,Cloudy,0.0,65,Cloudy,0.0,57,,,0.28,0.0,0.03
 2026-12-14,Hickory Grove Church Bridge,0.04,63,Cloudy,0.0,66,Cloudy,0.0,57,,,0.02,0.0,0.0
+2026-12-15,112-25 Site A,0.0,40,Sunny,0.0,50,Sunny,0.0,48,,,0.0,0.0,0.0
+2026-12-15,112-25 Site B,0.0,40,Sunny,0.0,50,Sunny,0.0,48,,,0.0,0.0,0.0
+2026-12-15,131-24.03 Site A,0.0,40,Partly cloudy,0.0,52,Sunny,0.0,50,,,0.0,0.0,0.0
+2026-12-15,131-24.03 Site B,0.0,40,Partly cloudy,0.0,51,Sunny,0.0,50,,,0.0,0.0,0.0
+2026-12-15,131-24.03 Site C,0.0,40,Partly cloudy,0.0,51,Sunny,0.0,50,,,0.0,0.0,0.0
+2026-12-15,131-24.04 Site A,0.0,40,Partly cloudy,0.0,51,Sunny,0.0,50,,,0.0,0.0,0.0
+2026-12-15,131-24.04 Site C,0.0,40,Partly cloudy,0.0,52,Sunny,0.0,50,,,0.0,0.0,0.0
+2026-12-15,131-24.04 Site D,0.0,40,Sunny,0.0,50,Sunny,0.0,48,,,0.0,0.0,0.0
+2026-12-15,131-24.07 St. Ellen,0.0,41,Partly cloudy,0.0,52,Sunny,0.0,51,,,0.0,0.0,0.0
+2026-12-15,162-19A Perry Industrial Bridge,0.0,41,Sunny,0.0,51,Sunny,0.0,49,,,0.0,0.0,0.0
+2026-12-15,Bexley Road,0.0,41,Partly cloudy,0.0,52,Sunny,0.0,50,,,0.0,0.0,0.0
+2026-12-15,Buck Creek Road,0.0,41,Sunny,0.0,51,Sunny,0.0,49,,,0.0,0.0,0.0
+2026-12-15,Ellis Odom Bridge,0.0,40,Sunny,0.0,50,Sunny,0.0,48,,,0.0,0.0,0.0
+2026-12-15,Hickory Grove Church Bridge,0.0,40,Sunny,0.0,51,Sunny,0.0,49,,,0.0,0.0,0.0
