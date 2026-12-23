@@ -12620,7 +12620,7 @@
 "radar_pending": "",
 "model_pm_rain_in": 0.41,
 "pm_conditions": "Rain",
-"pm_rain_in": 0.21,
+"pm_rain_in": 0.2,
 "temp_5pm_f": 66
 },
 {
@@ -12652,7 +12652,7 @@
 "radar_pending": "",
 "model_pm_rain_in": 0.41,
 "pm_conditions": "Rain",
-"pm_rain_in": 0.24,
+"pm_rain_in": 0.23,
 "temp_5pm_f": 66
 },
 {
@@ -12668,7 +12668,7 @@
 "radar_pending": "",
 "model_pm_rain_in": 0.0,
 "pm_conditions": "Rain",
-"pm_rain_in": 0.16,
+"pm_rain_in": 0.17,
 "temp_5pm_f": 66
 },
 {
@@ -12700,7 +12700,175 @@
 "radar_pending": "",
 "model_pm_rain_in": 0.02,
 "pm_conditions": "Rain",
-"pm_rain_in": 0.16,
+"pm_rain_in": 0.17,
 "temp_5pm_f": 66
+},
+{
+"date": "2026-12-23",
+"site": "112-25 Site A",
+"model_overnight_rain_in": 0.74,
+"overnight_rain_in": 1.5,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.26,
+"am_conditions": "Rain",
+"am_rain_in": 0.68,
+"temp_12pm_f": 70,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "112-25 Site B",
+"model_overnight_rain_in": 0.74,
+"overnight_rain_in": 1.5,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.26,
+"am_conditions": "Rain",
+"am_rain_in": 0.68,
+"temp_12pm_f": 70,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "131-24.03 Site A",
+"model_overnight_rain_in": 4.0,
+"overnight_rain_in": 1.68,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.04,
+"am_conditions": "Rain",
+"am_rain_in": 0.39,
+"temp_12pm_f": 69,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "131-24.03 Site B",
+"model_overnight_rain_in": 3.6,
+"overnight_rain_in": 1.56,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.09,
+"am_conditions": "Rain",
+"am_rain_in": 0.33,
+"temp_12pm_f": 70,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "131-24.03 Site C",
+"model_overnight_rain_in": 1.69,
+"overnight_rain_in": 1.34,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.13,
+"am_conditions": "Rain",
+"am_rain_in": 0.57,
+"temp_12pm_f": 69,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "131-24.04 Site A",
+"model_overnight_rain_in": 1.96,
+"overnight_rain_in": 1.5,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.82,
+"am_conditions": "Rain",
+"am_rain_in": 0.06,
+"temp_12pm_f": 70,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "131-24.04 Site C",
+"model_overnight_rain_in": 0.55,
+"overnight_rain_in": 1.49,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.16,
+"am_conditions": "Rain",
+"am_rain_in": 0.05,
+"temp_12pm_f": 72,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "131-24.04 Site D",
+"model_overnight_rain_in": 0.63,
+"overnight_rain_in": 1.55,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.06,
+"am_conditions": "Rain",
+"am_rain_in": 0.47,
+"temp_12pm_f": 70,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "131-24.07 St. Ellen",
+"model_overnight_rain_in": 0.98,
+"overnight_rain_in": 1.87,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.06,
+"am_conditions": "Rain",
+"am_rain_in": 0.1,
+"temp_12pm_f": 72,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "162-19A Perry Industrial Bridge",
+"model_overnight_rain_in": 2.24,
+"overnight_rain_in": 2.08,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.02,
+"am_conditions": "Rain",
+"am_rain_in": 0.69,
+"temp_12pm_f": 70,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "Bexley Road",
+"model_overnight_rain_in": 1.08,
+"overnight_rain_in": 1.84,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.16,
+"am_conditions": "Rain",
+"am_rain_in": 0.04,
+"temp_12pm_f": 72,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "Buck Creek Road",
+"model_overnight_rain_in": 2.66,
+"overnight_rain_in": 1.61,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.09,
+"am_conditions": "Rain",
+"am_rain_in": 0.32,
+"temp_12pm_f": 68,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "Ellis Odom Bridge",
+"model_overnight_rain_in": 1.19,
+"overnight_rain_in": 1.12,
+"temp_8am_f": 65,
+"model_am_rain_in": 1.16,
+"am_conditions": "Rain",
+"am_rain_in": 0.31,
+"temp_12pm_f": 67,
+"radar_pending": ""
+},
+{
+"date": "2026-12-23",
+"site": "Hickory Grove Church Bridge",
+"model_overnight_rain_in": 1.06,
+"overnight_rain_in": 1.28,
+"temp_8am_f": 65,
+"model_am_rain_in": 0.67,
+"am_conditions": "Rain",
+"am_rain_in": 0.27,
+"temp_12pm_f": 68,
+"radar_pending": ""
 }
 ]
