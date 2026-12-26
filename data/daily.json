@@ -13160,8 +13160,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 46,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 45
 },
 {
 "date": "2026-12-25",
@@ -13172,8 +13176,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 46,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 45
 },
 {
 "date": "2026-12-25",
@@ -13184,8 +13192,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 47
 },
 {
 "date": "2026-12-25",
@@ -13196,8 +13208,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 47
 },
 {
 "date": "2026-12-25",
@@ -13208,8 +13224,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 46,
-"radar_pending": ""
+"temp_12pm_f": 47,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 46
 },
 {
 "date": "2026-12-25",
@@ -13220,8 +13240,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 46
 },
 {
 "date": "2026-12-25",
@@ -13232,8 +13256,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 49,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 46
 },
 {
 "date": "2026-12-25",
@@ -13244,8 +13272,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 46,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 46
 },
 {
 "date": "2026-12-25",
@@ -13256,8 +13288,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 49,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 46
 },
 {
 "date": "2026-12-25",
@@ -13268,8 +13304,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 49,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 47
 },
 {
 "date": "2026-12-25",
@@ -13280,8 +13320,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 46
 },
 {
 "date": "2026-12-25",
@@ -13292,8 +13336,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 47
 },
 {
 "date": "2026-12-25",
@@ -13304,8 +13352,12 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 46,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 47
 },
 {
 "date": "2026-12-25",
@@ -13316,7 +13368,11 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "am_rain_in": 0.0,
-"temp_12pm_f": 47,
-"radar_pending": ""
+"temp_12pm_f": 48,
+"radar_pending": "",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"pm_rain_in": 0.0,
+"temp_5pm_f": 46
 }
 ]
