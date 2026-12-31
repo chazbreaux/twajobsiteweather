@@ -877,31 +877,45 @@ date,site,overnight_rain_in,temp_8am_f,am_conditions,am_rain_in,temp_12pm_f,pm_c
 2026-12-28,Buck Creek Road,0.0,39,Sunny,0.0,53,Sunny,0.0,53,,,0.0,0.0,0.0
 2026-12-28,Ellis Odom Bridge,0.0,41,Sunny,0.0,52,Sunny,0.0,52,,,0.0,0.0,0.0
 2026-12-28,Hickory Grove Church Bridge,0.0,40,Sunny,0.0,53,Sunny,0.0,53,,,0.0,0.0,0.0
-2026-12-29,112-25 Site A,0.0,33,Sunny,0.0,57,Sunny,0.0,52,,,0.0,0.0,0.0
-2026-12-29,112-25 Site B,0.0,33,Sunny,0.0,57,Sunny,0.0,52,,,0.0,0.0,0.0
-2026-12-29,131-24.03 Site A,0.0,36,Sunny,0.0,58,Sunny,0.0,54,,,0.0,0.0,0.0
-2026-12-29,131-24.03 Site B,0.0,36,Sunny,0.0,58,Sunny,0.0,54,,,0.0,0.0,0.0
-2026-12-29,131-24.03 Site C,0.0,35,Sunny,0.0,58,Sunny,0.0,54,,,0.0,0.0,0.0
-2026-12-29,131-24.04 Site A,0.0,35,Sunny,0.0,58,Sunny,0.0,53,,,0.0,0.0,0.0
-2026-12-29,131-24.04 Site C,0.0,34,Sunny,0.0,60,Sunny,0.0,55,,,0.0,0.0,0.0
-2026-12-29,131-24.04 Site D,0.0,34,Sunny,0.0,57,Sunny,0.0,52,,,0.0,0.0,0.0
-2026-12-29,131-24.07 St. Ellen,0.0,34,Sunny,0.0,59,Sunny,0.0,54,,,0.0,0.0,0.0
-2026-12-29,162-19A Perry Industrial Bridge,0.0,34,Sunny,0.0,58,Sunny,0.0,52,,,0.0,0.0,0.0
-2026-12-29,Bexley Road,0.0,35,Sunny,0.0,59,Sunny,0.0,54,,,0.0,0.0,0.0
-2026-12-29,Buck Creek Road,0.0,34,Sunny,0.0,57,Sunny,0.0,52,,,0.0,0.0,0.0
-2026-12-29,Ellis Odom Bridge,0.0,34,Sunny,0.0,56,Sunny,0.0,51,,,0.0,0.0,0.0
-2026-12-29,Hickory Grove Church Bridge,0.0,34,Sunny,0.0,56,Sunny,0.0,52,,,0.0,0.0,0.0
-2026-12-30,112-25 Site A,0.0,38,Partly cloudy,0.0,55,Partly cloudy,0.0,51,,,0.0,0.0,0.0
-2026-12-30,112-25 Site B,0.0,38,Partly cloudy,0.0,55,Partly cloudy,0.0,51,,,0.0,0.0,0.0
-2026-12-30,131-24.03 Site A,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,53,,,0.0,0.0,0.0
-2026-12-30,131-24.03 Site B,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,53,,,0.0,0.0,0.0
-2026-12-30,131-24.03 Site C,0.0,40,Sunny,0.0,57,Partly cloudy,0.0,54,,,0.0,0.0,0.0
-2026-12-30,131-24.04 Site A,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,54,,,0.0,0.0,0.0
-2026-12-30,131-24.04 Site C,0.0,39,Sunny,0.0,58,Partly cloudy,0.0,53,,,0.0,0.0,0.0
-2026-12-30,131-24.04 Site D,0.0,39,Sunny,0.0,55,Partly cloudy,0.0,51,,,0.0,0.0,0.0
-2026-12-30,131-24.07 St. Ellen,0.0,40,Sunny,0.0,57,Partly cloudy,0.0,54,,,0.0,0.0,0.0
-2026-12-30,162-19A Perry Industrial Bridge,0.0,37,Sunny,0.0,56,Partly cloudy,0.0,53,,,0.0,0.0,0.0
-2026-12-30,Bexley Road,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,53,,,0.0,0.0,0.0
-2026-12-30,Buck Creek Road,0.0,37,Sunny,0.0,55,Partly cloudy,0.0,52,,,0.0,0.0,0.0
-2026-12-30,Ellis Odom Bridge,0.0,38,Sunny,0.0,54,Cloudy,0.0,52,,,0.0,0.0,0.0
-2026-12-30,Hickory Grove Church Bridge,0.0,39,Sunny,0.0,55,Partly cloudy,0.0,52,,,0.0,0.0,0.0
+2026-12-29,112-25 Site A,0.0,33,Sunny,0.0,57,Sunny,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,112-25 Site B,0.0,33,Sunny,0.0,57,Sunny,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,131-24.03 Site A,0.0,36,Sunny,0.0,58,Sunny,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,131-24.03 Site B,0.0,36,Sunny,0.0,58,Sunny,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,131-24.03 Site C,0.0,35,Sunny,0.0,58,Sunny,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,131-24.04 Site A,0.0,35,Sunny,0.0,58,Sunny,0.0,53,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,131-24.04 Site C,0.0,34,Sunny,0.0,60,Sunny,0.0,55,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,131-24.04 Site D,0.0,34,Sunny,0.0,57,Sunny,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,131-24.07 St. Ellen,0.0,34,Sunny,0.0,59,Sunny,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,162-19A Perry Industrial Bridge,0.0,34,Sunny,0.0,58,Sunny,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,Bexley Road,0.0,35,Sunny,0.0,59,Sunny,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,Buck Creek Road,0.0,34,Sunny,0.0,57,Sunny,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,Ellis Odom Bridge,0.0,34,Sunny,0.0,56,Sunny,0.0,51,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-29,Hickory Grove Church Bridge,0.0,34,Sunny,0.0,56,Sunny,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,112-25 Site A,0.0,38,Partly cloudy,0.0,55,Partly cloudy,0.0,51,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,112-25 Site B,0.0,38,Partly cloudy,0.0,55,Partly cloudy,0.0,51,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,131-24.03 Site A,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,53,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,131-24.03 Site B,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,53,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,131-24.03 Site C,0.0,40,Sunny,0.0,57,Partly cloudy,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,131-24.04 Site A,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,131-24.04 Site C,0.0,39,Sunny,0.0,58,Partly cloudy,0.0,53,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,131-24.04 Site D,0.0,39,Sunny,0.0,55,Partly cloudy,0.0,51,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,131-24.07 St. Ellen,0.0,40,Sunny,0.0,57,Partly cloudy,0.0,54,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,162-19A Perry Industrial Bridge,0.0,37,Sunny,0.0,56,Partly cloudy,0.0,53,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,Bexley Road,0.0,40,Sunny,0.0,56,Partly cloudy,0.0,53,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,Buck Creek Road,0.0,37,Sunny,0.0,55,Partly cloudy,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,Ellis Odom Bridge,0.0,38,Sunny,0.0,54,Cloudy,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-30,Hickory Grove Church Bridge,0.0,39,Sunny,0.0,55,Partly cloudy,0.0,52,"overnight,am,pm",,0.0,0.0,0.0
+2026-12-31,112-25 Site A,,34,Sunny,,56,,,,"overnight,am",,0.0,0.0,
+2026-12-31,112-25 Site B,,34,Sunny,,56,,,,"overnight,am",,0.0,0.0,
+2026-12-31,131-24.03 Site A,,34,Sunny,,58,,,,"overnight,am",,0.0,0.0,
+2026-12-31,131-24.03 Site B,,34,Sunny,,58,,,,"overnight,am",,0.0,0.0,
+2026-12-31,131-24.03 Site C,,35,Sunny,,58,,,,"overnight,am",,0.0,0.0,
+2026-12-31,131-24.04 Site A,,35,Sunny,,58,,,,"overnight,am",,0.0,0.0,
+2026-12-31,131-24.04 Site C,,34,Sunny,,59,,,,"overnight,am",,0.0,0.0,
+2026-12-31,131-24.04 Site D,,34,Sunny,,56,,,,"overnight,am",,0.0,0.0,
+2026-12-31,131-24.07 St. Ellen,,35,Sunny,,58,,,,"overnight,am",,0.0,0.0,
+2026-12-31,162-19A Perry Industrial Bridge,,32,Partly cloudy,,58,,,,"overnight,am",,0.0,0.0,
+2026-12-31,Bexley Road,,36,Sunny,,57,,,,"overnight,am",,0.0,0.0,
+2026-12-31,Buck Creek Road,,32,Partly cloudy,,58,,,,"overnight,am",,0.0,0.0,
+2026-12-31,Ellis Odom Bridge,,33,Sunny,,56,,,,"overnight,am",,0.0,0.0,
+2026-12-31,Hickory Grove Church Bridge,,33,Sunny,,57,,,,"overnight,am",,0.0,0.0,
