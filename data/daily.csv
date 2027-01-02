@@ -919,17 +919,17 @@ date,site,overnight_rain_in,temp_8am_f,am_conditions,am_rain_in,temp_12pm_f,pm_c
 2026-12-31,Buck Creek Road,,32,Partly cloudy,,58,Sunny,,55,"overnight,am,pm",,0.0,0.0,0.0
 2026-12-31,Ellis Odom Bridge,,33,Sunny,,56,Sunny,,54,"overnight,am,pm",,0.0,0.0,0.0
 2026-12-31,Hickory Grove Church Bridge,,33,Sunny,,57,Sunny,,55,"overnight,am,pm",,0.0,0.0,0.0
-2027-01-01,112-25 Site A,,37,Sunny,,67,,,,"overnight,am",,0.0,0.0,
-2027-01-01,112-25 Site B,,37,Sunny,,67,,,,"overnight,am",,0.0,0.0,
-2027-01-01,131-24.03 Site A,,39,Sunny,,68,,,,"overnight,am",,0.0,0.0,
-2027-01-01,131-24.03 Site B,,40,Sunny,,68,,,,"overnight,am",,0.0,0.0,
-2027-01-01,131-24.03 Site C,,40,Sunny,,68,,,,"overnight,am",,0.0,0.0,
-2027-01-01,131-24.04 Site A,,39,Sunny,,68,,,,"overnight,am",,0.0,0.0,
-2027-01-01,131-24.04 Site C,,38,Sunny,,68,,,,"overnight,am",,0.0,0.0,
-2027-01-01,131-24.04 Site D,,38,Sunny,,66,,,,"overnight,am",,0.0,0.0,
-2027-01-01,131-24.07 St. Ellen,,39,Partly cloudy,,69,,,,"overnight,am",,0.0,0.0,
-2027-01-01,162-19A Perry Industrial Bridge,,37,Sunny,,69,,,,"overnight,am",,0.0,0.0,
-2027-01-01,Bexley Road,,40,Partly cloudy,,68,,,,"overnight,am",,0.0,0.0,
-2027-01-01,Buck Creek Road,,37,Partly cloudy,,68,,,,"overnight,am",,0.0,0.0,
-2027-01-01,Ellis Odom Bridge,,37,Partly cloudy,,66,,,,"overnight,am",,0.0,0.0,
-2027-01-01,Hickory Grove Church Bridge,,39,Partly cloudy,,66,,,,"overnight,am",,0.0,0.0,
+2027-01-01,112-25 Site A,,37,Sunny,,67,Sunny,,62,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,112-25 Site B,,37,Sunny,,67,Sunny,,62,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,131-24.03 Site A,,39,Sunny,,68,Partly cloudy,,66,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,131-24.03 Site B,,40,Sunny,,68,Partly cloudy,,66,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,131-24.03 Site C,,40,Sunny,,68,Sunny,,66,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,131-24.04 Site A,,39,Sunny,,68,Partly cloudy,,65,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,131-24.04 Site C,,38,Sunny,,68,Sunny,,64,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,131-24.04 Site D,,38,Sunny,,66,Sunny,,62,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,131-24.07 St. Ellen,,39,Partly cloudy,,69,Sunny,,64,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,162-19A Perry Industrial Bridge,,37,Sunny,,69,Partly cloudy,,66,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,Bexley Road,,40,Partly cloudy,,68,Sunny,,63,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,Buck Creek Road,,37,Partly cloudy,,68,Partly cloudy,,65,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,Ellis Odom Bridge,,37,Partly cloudy,,66,Partly cloudy,,64,"overnight,am,pm",,0.0,0.0,0.0
+2027-01-01,Hickory Grove Church Bridge,,39,Partly cloudy,,66,Partly cloudy,,65,"overnight,am,pm",,0.0,0.0,0.0

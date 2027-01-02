@@ -14685,7 +14685,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 67,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"temp_5pm_f": 62
 },
 {
 "date": "2027-01-01",
@@ -14695,7 +14698,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 67,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"temp_5pm_f": 62
 },
 {
 "date": "2027-01-01",
@@ -14705,7 +14711,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 68,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"temp_5pm_f": 66
 },
 {
 "date": "2027-01-01",
@@ -14715,7 +14724,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 68,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"temp_5pm_f": 66
 },
 {
 "date": "2027-01-01",
@@ -14725,7 +14737,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 68,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"temp_5pm_f": 66
 },
 {
 "date": "2027-01-01",
@@ -14735,7 +14750,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 68,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"temp_5pm_f": 65
 },
 {
 "date": "2027-01-01",
@@ -14745,7 +14763,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 68,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"temp_5pm_f": 64
 },
 {
 "date": "2027-01-01",
@@ -14755,7 +14776,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 66,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"temp_5pm_f": 62
 },
 {
 "date": "2027-01-01",
@@ -14765,7 +14789,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
 "temp_12pm_f": 69,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"temp_5pm_f": 64
 },
 {
 "date": "2027-01-01",
@@ -14775,7 +14802,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Sunny",
 "temp_12pm_f": 69,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"temp_5pm_f": 66
 },
 {
 "date": "2027-01-01",
@@ -14785,7 +14815,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
 "temp_12pm_f": 68,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Sunny",
+"temp_5pm_f": 63
 },
 {
 "date": "2027-01-01",
@@ -14795,7 +14828,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
 "temp_12pm_f": 68,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"temp_5pm_f": 65
 },
 {
 "date": "2027-01-01",
@@ -14805,7 +14841,10 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
 "temp_12pm_f": 66,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"temp_5pm_f": 64
 },
 {
 "date": "2027-01-01",
@@ -14815,6 +14854,9 @@
 "model_am_rain_in": 0.0,
 "am_conditions": "Partly cloudy",
 "temp_12pm_f": 66,
-"radar_pending": "overnight,am"
+"radar_pending": "overnight,am,pm",
+"model_pm_rain_in": 0.0,
+"pm_conditions": "Partly cloudy",
+"temp_5pm_f": 65
 }
 ]
